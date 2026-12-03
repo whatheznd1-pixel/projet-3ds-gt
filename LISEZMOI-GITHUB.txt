@@ -1,0 +1,27 @@
+COMPILER GT RACING 3DS AVEC GITHUB (sans rien installer)
+=========================================================
+
+1) Creer un compte gratuit sur https://github.com (si tu n'en as pas).
+
+2) Creer un depot : bouton "+" en haut a droite > "New repository".
+   Nom : GTRacing3DS. Laisser en "Public" ou "Private", puis "Create repository".
+
+3) Sur la page du depot, cliquer "uploading an existing file", puis glisser
+   TOUT le contenu du dossier GTRacing3DS (main.c, Makefile, icon.png ET le
+   dossier .github). Cliquer "Commit changes".
+
+   Si le dossier .github est invisible sur ton ordinateur (Mac), fais plutot :
+   onglet "Actions" > "set up a workflow yourself", colle le contenu du fichier
+   compiler-github-copie.yml, puis "Commit changes".
+
+4) Onglet "Actions" : la compilation demarre toute seule (2 a 5 minutes).
+   Si rien ne demarre : clique sur "Compiler GT Racing 3DS" > "Run workflow".
+
+5) Quand la pastille est verte, clique sur la compilation terminee, descends
+   jusqu'a "Artifacts" et telecharge "GTRacing3DS" (un zip qui contient
+   GTRacing3DS.3dsx).
+
+6) Copie GTRacing3DS.3dsx sur la carte SD dans /3ds/GTRacing3DS/ et lance-le
+   depuis le Homebrew Launcher.
+
+Si la pastille est rouge : clique dessus, copie le message d'erreur et envoie-le moi.

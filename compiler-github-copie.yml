@@ -1,0 +1,27 @@
+name: Compiler GT Racing 3DS
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: devkitpro/devkitarm
+    steps:
+      - name: Recuperer le code
+        uses: actions/checkout@v4
+
+      - name: Installer les bibliotheques 3DS
+        run: |
+          dkp-pacman -Sy --noconfirm
+          dkp-pacman -S --noconfirm 3ds-dev
+
+      - name: Compiler
+        run: make
+
+      - name: Publier le jeu
+        uses: actions/upload-artifact@v4
+        with:
+          name: GTRacing3DS
+          path: GTRacing3DS.3dsx

@@ -1,0 +1,25 @@
+GT RACING 3DS - comment obtenir le jeu (.3dsx)
+==============================================
+
+Ce dossier contient le code source (main.c), un Makefile corrige et une icone.
+Le fichier .3dsx est produit en compilant le code avec devkitPro.
+
+1) INSTALLER devkitPro (une seule fois)
+   Windows : telecharger l'installeur sur https://devkitpro.org/wiki/Getting_Started
+             (devkitPro Updater), choisir "3DS Development".
+   Linux/Mac : suivre la meme page (dkp-pacman), puis :
+             sudo dkp-pacman -S 3ds-dev
+
+2) COMPILER
+   Ouvrir le terminal "MSYS2" de devkitPro (Windows) ou un terminal (Linux/Mac),
+   aller dans ce dossier, puis taper :
+        make
+   Le fichier GTRacing3DS.3dsx apparait dans le dossier.
+
+3) INSTALLER SUR LA CONSOLE
+   Copier GTRacing3DS.3dsx dans la carte SD : /3ds/GTRacing3DS/
+   Lancer le Homebrew Launcher et choisir GT Racing 3DS.
+
+COMMANDES : A accelerer, B freiner, gauche/droite tourner, START pause.
+
+Pour un .cia : il faut en plus makerom et bannertool (non fournis ici).
